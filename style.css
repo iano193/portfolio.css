@@ -1,0 +1,124 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #e3f2fd, #f4f6f9);
+}
+
+/* Main layout */
+.portfolio-container {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* LEFT SIDEBAR */
+.sidebar-left {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Cards (BLUE STYLE 🔥) */
+.card,
+.Contact-Box {
+  background: #007bff; /* bright blue */
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  transition: 0.3s;
+}
+
+/* Hover effect */
+.card:hover,
+.Contact-Box:hover {
+  transform: translateY(-5px);
+  background: #0056b3;
+}
+
+/* Headings inside cards */
+.card h3,
+.Contact-Box h3 {
+  margin-bottom: 10px;
+  border-bottom: 2px solid white;
+  padding-bottom: 5px;
+}
+
+/* PROFILE CENTER */
+.profile-main {
+  background: white;
+  text-align: center;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* IMAGE (center + smaller ✅) */
+.image-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.image-wrapper img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #007bff;
+}
+
+/* Name */
+.profile-main h1 {
+  margin-bottom: 10px;
+  color: #007bff;
+}
+
+/* Title */
+.profile-main h2 {
+  color: #555;
+  font-weight: normal;
+}
+
+/* RIGHT SIDEBAR */
+.sidebar-right {
+  display: flex;
+  align-items: flex-start;
+}
+
+/* About card (light blue theme) */
+.about-card {
+  background: #e3f2fd;
+  padding: 20px;
+  border-radius: 12px;
+  width: 100%;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  border-left: 6px solid #007bff;
+}
+
+/* Header */
+.class-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  color: #007bff;
+  font-weight: bold;
+}
+
+/* Lists */
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 5px;
+}
